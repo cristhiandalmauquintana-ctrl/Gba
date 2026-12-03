@@ -59,6 +59,16 @@
       "license": "No especificada",
       "sourceUrl": "https://es.wikipedia.org/wiki/Pok%C3%A9mon_Rojo_Fuego_y_Verde_Hoja",
       "description": "Remake de Kanto con Pokémon exclusivos como Vulpix, Meowth y Magmar."
+    },
+    {
+      "id": "pokemon-ultra-violet",
+      "title": "Pokémon Ultra Violet",
+      "system": "gba",
+      "file": "roms/ultraviolet.gba",
+      "author": "LocksmithArmy (ROM Hack)",
+      "license": "No especificada",
+      "sourceUrl": "https://www.pokecommunity.com/showthread.php?t=210275",
+      "description": "ROM hack de Pokémon Rojo Fuego que permite capturar los 386 Pokémon de la tercera generación sin intercambios ni eventos."
     }
   ]
 }
